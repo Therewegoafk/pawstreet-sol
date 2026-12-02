@@ -1,6 +1,6 @@
 # X API Pay-Per-Use Cost & Rate-Limit Audit (For X Optimizer)
 
-_Generated automatically on 2026-12-02 22:28 UTC by Gaspard Ledger (#6 CFO) & Soren Vance (#9 CTO)_
+_Generated automatically on 2026-12-02 23:12 UTC by Gaspard Ledger (#6 CFO) & Soren Vance (#9 CTO)_
 
 ## Budget & Runway Parameters
 - **Initial Prepaid Credit**: `$5.00`
@@ -8,7 +8,7 @@ _Generated automatically on 2026-12-02 22:28 UTC by Gaspard Ledger (#6 CFO) & So
 - **Safety Reserve**: `$0.25`
 - **Total Spent**: `$0.0180` | **Remaining**: `$4.9820`
 - **Guaranteed Runway at Cap**: `~94 days`
-- **Companion 0€ LLM Calls Today**: `77`
+- **Companion 0€ LLM Calls Today**: `83`
 
 ## Endpoint Spend Breakdown
 | Operation | Count | Total Cost (USD) |
