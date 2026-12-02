@@ -1,6 +1,6 @@
 # PawStreet Corp — Automated Compliance Certificate (MiCA / SEC / GDPR / Ads)
 
-_Signed by Maître H. Sterling (#8 General Counsel) — 2026-12-02 22:28 UTC_
+_Signed by Maître H. Sterling (#8 General Counsel) — 2026-12-02 23:12 UTC_
 
 - **Total Outbound Communications Audited**: `0`
 - **Approved & Compliant**: `0` (`100.0%`)
